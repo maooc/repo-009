@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+*.log
+npm-debug.log*
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
